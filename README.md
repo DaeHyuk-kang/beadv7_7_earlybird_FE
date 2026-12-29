@@ -8,6 +8,12 @@ React 19 + TypeScript + Vite 기반 SPA. `beadv7_7_earlybird_BE`의 Spring Cloud
 마이크로서비스(user / project / cart / order / payment / settlement / board / notification)를 호출한다.
 (file-service는 미구현 스켈레톤이라 제외)
 
+## 시연 영상
+
+[![얼리버드 시연 영상](docs/demo.png)](https://github.com/DaeHyuk-kang/beadv7_7_earlybird_BE/releases/download/demo/earlybird-demo.mp4)
+
+이미지를 누르면 영상(MP4, 약 7분, 209MB)을 내려받습니다.
+
 ## 시작하기
 
 ```bash
